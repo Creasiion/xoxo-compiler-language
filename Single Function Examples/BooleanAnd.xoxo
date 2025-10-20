@@ -1,0 +1,4 @@
+ballroom(){
+    boolean b = true and false;
+    gossip(b);
+}

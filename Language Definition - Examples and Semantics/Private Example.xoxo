@@ -1,0 +1,39 @@
+PS[:
+This program demonstrates:
+- How to mark a class and its members as private using 'Shh!'
+- The default visibility in .xoxo is public
+- 'Shh!' makes a class, property, or method private
+- Private methods (like 'spillTea') can only be called from inside the same class
+
+Why this won't work in Ballroom()/Main:
+Trying to call 'spillTea()'' from outside the class will cause an error,
+because it's marked with `Shh!`, meaning it's not visible externally.
+
+Expected output (if called from inside):
+"Serving: [name]"
+"Scandal: [scandal]"
+
+Trying to call 'mess.spillTea();' from Ballroom would raise an access error.
+:]
+
+
+Shh! Houseof SecretDesign {
+    string name;
+    Shh! string scandal;
+
+    mix(string n, string tea){
+        name = n;
+        scandal = tea;
+    }
+
+    Serve info(ReturnType void){
+        gossip("Serving: " + name);
+        spillTea(); PS: allowed, since it's private call from inside the House
+    }
+
+    Shh! Serve spillTea(ReturnType void){
+        gossip("Scandal: " + scandal);
+    }
+}
+
+

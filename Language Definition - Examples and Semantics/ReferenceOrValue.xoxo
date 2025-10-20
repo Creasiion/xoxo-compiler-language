@@ -1,0 +1,33 @@
+PS[:
+About parameter passing in .xoxo:
+
+- Basic types (int, float, bool, string) are passed by VALUE.
+  This means changes made inside a function do NOT affect the original.
+
+- User-defined types (Cocktail, Houseof) and arrays are passed by REFERENCE.
+  This means any changes made inside a function DO affect the original.
+
+This makes .xoxo flexible and fabulous hehe! quick for simple values, powerful for structured glam.
+:]
+
+Houseof Person {
+    string name;
+    int age;
+
+    mix(string n, int a){
+        name = n;
+        age = a;
+    }
+
+    Serve glowUp(ReturnType void){
+        age += 1;
+    }
+}
+
+Serve updateAge(Person p : ReturnType void){
+    p.glowUp();  PS: p is passed by reference, so this changes the original
+}
+
+Serve bumpNum(int n : ReturnType void){
+    n += 1;      PS: n is passed by value, original stays the same
+}

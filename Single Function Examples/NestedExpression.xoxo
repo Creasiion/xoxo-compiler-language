@@ -1,0 +1,6 @@
+ballroom() {
+    int x = (1 + 2) * (3 + 4);
+    boolean b = (true and not false) or (false and true);
+    gossip(x);
+    gossip(b);
+}

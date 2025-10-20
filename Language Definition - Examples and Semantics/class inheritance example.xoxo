@@ -1,0 +1,38 @@
+PS[:
+This program demonstrates:
+- Class inheritance using `childOf ~`
+- Constructor chaining with `super.mix()`
+- Method override with `serve()`
+Expected output:
+House of Nova has 8 trophies.
+House of Luma rises in the legacy of Nova with 8 trophies.
+:]
+
+Houseof FashionHouse {
+    string name;
+    int trophies;
+
+    mix(string n, int t){
+        name = n;
+        trophies = t;
+    }
+
+    Serve info(ReturnType void){
+        gossip("House of " + name + " has " + give(trophies) + " trophies.");
+    }
+}
+
+Houseof HouseOfLuma childOf ~ FashionHouse {
+    mix(){
+        mother.mix("Nova", 8);  PS: Inherit from the mother house
+    }
+
+    Serve info(ReturnType void){
+        gossip("House of Luma rises in the legacy of " + name + " with " + give(trophies) + " trophies.");
+    }
+}
+
+Ballroom(){
+    HouseOfLuma newGen;
+    newGen.info();
+}

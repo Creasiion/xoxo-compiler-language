@@ -1,0 +1,52 @@
+PS: This is a comment!
+PS[: This is a block comment,
+Here is how to create the composite type, similar to structs in C++
+
+Cocktail typename {
+    PS: variables here
+
+    mix(parameters){
+        PS: set variables here - this is the constructor
+    }
+
+    pour(){
+        PS: deallocate here - this is the destructor
+    }
+}
+
+The program creates a person composite type, changes the values, and prints out the info
+Expected output:
+Teacher's name: Jane Doe
+Teacher's current age: 19
+Teacher's new age: 21
+Spilling the tea on Jane Doe before cleanup.
+:]
+
+Cocktail Person {
+    string name;
+    int age;
+
+    mix(){
+        name = "Jane Doe";
+        age = 19;
+    }
+
+    mix(string starterName, int starterAge){
+        name = starterName;
+        age = starterAge;
+    }
+
+    pour(){
+        gossip("Spilling the tea on " + name + " before cleanup.");
+    }
+}
+
+
+Ballroom(){
+    Person englishTeacher; PS: auto calls mix()
+    gossip("Teacher's name: " + give(englishTeacher.name));
+    gossip("Teacher's current age: " + give(englishTeacher.age));
+
+    englishTeacher.age = 21;
+    gossip("Teacher's new age: " + give(englishTeacher.age));
+}

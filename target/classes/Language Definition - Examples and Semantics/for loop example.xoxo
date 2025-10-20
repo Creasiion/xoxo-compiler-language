@@ -1,0 +1,24 @@
+PS: This is a comment!
+PS[: This is a block comment,
+Here is how to create a 'for' loop, now known as repeatAfterMe
+
+repeatAfterMe(set variable; condition) do{
+    //Code here
+} encore (adjust set variable);
+
+The program prints out whether or not the current number is even or odd up until 5 specifically
+:]
+
+Serve PrintEvenOrOdd(int maxVal : ReturnType void){
+    repeatAfterMe(i = 0; i <= maxVal) do {
+            if(i % 2 == 0) then{
+                gossip(give(i) + " is even");
+            }or else{
+                gossip(give(i) + " is odd");
+            }
+        } encore(i += 1);
+}
+
+Ballroom(){
+    PrintEvenOrOdd(5);
+}

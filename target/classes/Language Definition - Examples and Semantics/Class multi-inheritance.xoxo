@@ -1,0 +1,46 @@
+PS[:
+This program demonstrates:
+- Multiple inheritance with `childOf ~ Mother1, Mother2`
+- Constructor chaining from both mothers
+- Accessing methods from both mothers by name
+Expected output:
+Hello from PoliteParent!
+Sparkles activated!
+:]
+
+Houseof PoliteParent {
+    mix(){
+        gossip("Hello from PoliteParent!");
+    }
+
+    Serve greet(ReturnType void){
+        gossip("Good day, darling!");
+    }
+}
+
+Houseof SparklyParent {
+    mix(){
+        gossip("Sparkles activated!");
+    }
+
+    Serve sparkle(ReturnType void){
+        gossip("Sparkle sparkle");
+    }
+}
+
+Houseof FabulousChild childOf ~ PoliteParent, SparklyParent {
+    mix(){
+        PoliteParent.mix();
+        SparklyParent.mix();
+    }
+
+    Serve intro(ReturnType void){
+        PoliteParent.greet();
+        SparklyParent.sparkle();
+    }
+}
+
+Ballroom(){
+    FabulousChild baby;
+    baby.intro();
+}

@@ -1,0 +1,8 @@
+ballroom() {
+    boolean isSlay = false;
+    string happy = "hi";
+    if (isSlay == true) then {
+        happy = "HEY";
+    }
+    gossip(happy);
+}

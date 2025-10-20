@@ -1,0 +1,23 @@
+PS[:
+This program demonstrates:
+- Dynamic array declaration
+- Initialization without fixed size
+- Using .append() to add a new element
+- Looping through the array
+Expected output:
+Names:
+Luna
+Nova
+Vivi
+Electra
+:]
+
+Ballroom(){
+    Array names[string] = ["Luna", "Nova", "Vivi"];
+    names.append("Electra");
+
+    gossip("Names:");
+    repeatAfterMe(i = 0; i < 4) do {
+        gossip(names[i]);
+    } encore(i += 1);
+}

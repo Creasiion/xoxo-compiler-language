@@ -1,0 +1,40 @@
+PS[:
+This program demonstrates:
+- Static array declaration with a fixed size
+- Direct initialization
+- Looping through with repeatAfterMe
+Expected output:
+Colors:
+Red
+Blue
+Green
+
+Colors:
+Red
+Pink
+Green
+:]
+
+PS[: Note on array parameters:
+Array variableName[size : type] for static array parameters
+Array variableName[type] for dynamic array parameters
+:]
+
+Serve readArray(Array a[3 : string]: ReturnType void){
+    repeatAfterMe(i = 0; i < a.size) do {
+            gossip(a[i]);
+        } encore(i += 1);
+}
+
+Ballroom(){
+    Array colors[3 : string] = ["Red", "Blue", "Green"];
+
+    gossip("Colors:");
+    readArray(colors);
+
+    PS: Changing a color
+
+    colors[1] = "Pink";
+    gossip("Colors:");
+    readArray(colors);
+}

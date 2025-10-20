@@ -1,0 +1,57 @@
+PS[:
+This program demonstrates:
+- Static and dynamic array declaration
+- Cocktail (composite type) with arrays
+- Array initialization and access
+- Gossip output of individual and grouped data
+- 'append' to add a new element to a dynamic array
+Expected output:
+"Static Fame Scores:"
+88
+92
+95
+"Dynamic Icon List:"
+Luna
+Nova
+Vivi
+"Updated Icon List:"
+Luna
+Nova
+Vivi
+Electra
+:]
+
+Cocktail HouseStats {
+    Array fameScores[3 : int];      PS: Static array with fixed size
+    Array iconList[string];      PS: Dynamic array
+}
+
+Serve printStaticArray(Array vals[3 : int] : ReturnType void){
+    gossip("Static Fame Scores:");
+    repeatAfterMe(i = 0; i < vals.size) do {
+        gossip(give(vals[i]));
+    } encore(i += 1);
+}
+
+Serve printDynamicArray(Array icons[string] : ReturnType void){
+    gossip("Dynamic Icon List:");
+    repeatAfterMe(i = 0; i < icons.size) do {
+        gossip(icons[i]);
+    } encore(i += 1);
+}
+
+Ballroom(){
+    HouseStats stats;
+
+    stats.fameScores = [88, 92, 95];         PS: Static array initialization
+    stats.iconList = ["Luna", "Nova", "Vivi"];  PS: Dynamic array initialization
+
+    printStaticArray(stats.fameScores);
+    printDynamicArray(stats.iconList);
+
+    PS: Add a new icon to the dynamic array using .append
+    stats.iconList.append("Electra");
+
+    gossip("Updated Icon List:");
+    printStringArray(stats.iconList, 4);
+}

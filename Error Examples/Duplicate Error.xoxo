@@ -1,0 +1,9 @@
+PS: Duplicate class name "Houseof Diva", use --stage semantic
+
+Houseof Diva {
+    string name;
+}
+
+Houseof Diva {
+    int trophies;
+}

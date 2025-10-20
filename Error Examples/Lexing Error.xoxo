@@ -1,0 +1,3 @@
+PS: Invalid character "@" will cause a lexing error, run --stage lex command, should output token recognition error
+
+int grade = 90 @ 10;

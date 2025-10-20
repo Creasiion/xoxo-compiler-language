@@ -1,0 +1,11 @@
+Serve 2Sum(int a, int b : ReturnType int){
+  int queen = a + b;
+  slay queen;
+}
+
+ballroom() {
+  int x = 2Sum(1,2);
+  gossip(x);
+  int y = 2Sum(14, 20);
+  gossip(y);
+}

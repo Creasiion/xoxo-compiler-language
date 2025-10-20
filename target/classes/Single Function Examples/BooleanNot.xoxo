@@ -1,0 +1,4 @@
+ballroom(){
+    boolean flag = true;
+    gossip(not flag); PS: prints “false”
+}

@@ -1,0 +1,44 @@
+PS: This is a comment!
+
+PS[:
+This program demonstrates:
+- How to define and call functions using 'Serve'
+- Returning values with 'slay'
+- Using recursion to calculate Fibonacci numbers
+- Function composition (passing one function’s result into another)
+
+Expected output:
+Value of variables added together: 10
+Fibonacci = 13
+:]
+
+Serve 2Sum(int a, int b : ReturnType int){
+    int queen = a + b;
+    slay queen;
+}
+
+Serve GetHighestNum(int a, int b : ReturnType int){
+    if(a > b) then{
+        slay a;
+    } or else {
+        slay b;
+    }
+}
+
+Serve Fibonacci(int num : ReturnType int){
+    if(num <= 1) then {
+        slay num;
+    } or else {
+        slay Fibonacci(num - 1) + Fibonacci(num - 2);
+    }
+}
+
+Ballroom(){ PS: Main function
+    int val1 = 3;
+    int val2 = 7;
+    int total = 2Sum(val1, val2);
+
+    gossip("Value of variables added together: " + give(total));
+
+    gossip("Fibonacci = " + give(Fibonacci(GetHighestNum(val1, val2))));
+}

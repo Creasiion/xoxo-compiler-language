@@ -1,0 +1,8 @@
+ballroom(){
+    int x = 2 % 2;
+    gossip(x);
+    x += 12;
+    gossip(x);
+    x += 13;
+    gossip(x);
+}

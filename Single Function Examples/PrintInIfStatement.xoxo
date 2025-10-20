@@ -1,0 +1,6 @@
+ballroom() {
+    boolean isSlay = true;
+    if (isSlay == true) then {
+        gossip("IT FINALLY WORKED");
+    }
+}

@@ -1,0 +1,3 @@
+NOTE: Run functions in the folder "Single Function Examples"! Language Definition has functions that currently do not work as they have not been implemented (i.e. Inheritance)
+
+The only functions that don't work at the if-statements and loops in that folder...

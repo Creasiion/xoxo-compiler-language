@@ -1,0 +1,42 @@
+PS: This is a comment!
+PS[: This is a block comment,
+Here is how to make branches/if-statements
+
+if(statement) then{
+    //code
+}or if (statement) then{
+    //code
+}or else{
+    //code
+}
+
+The program below prints out the sum of two values, as well as the fibonacci of the highest one
+Input behavior:
+- 'listen()'' prompts the user for input at compile time
+- 'spill()'' collects the input and stores it in a variable
+
+In this example, the user is asked to input a number grade.
+The program then checks the grade and prints the appropriate letter grade.
+
+Expected behavior:
+If the user inputs 85, the output will be:
+"You got a B!"
+:]
+
+ballroom(){
+    PS: Spill can be used to take in command-line arguments when the program is compiled or run.
+
+    int grade = spill(listen("Input your number grade")); PS: For taking in input, make type whatever you want the user to return
+
+    if (grade >= 90) then{
+      gossip("You got an A!");
+    } or if (grade >= 80) then{
+      gossip("You got a B!");
+    } or if (grade >= 70) then{
+      gossip("You got a C.");
+    } or if (grade >= 60) then{
+      gossip("You got a D.");
+    } or else {
+      gossip("You failed.");
+    }
+}

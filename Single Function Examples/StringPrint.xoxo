@@ -1,0 +1,5 @@
+ballroom(){
+    string test;
+    test = "MIC DROP";
+    gossip(test);
+}

@@ -1,0 +1,60 @@
+PS: This is a comment!
+PS[: This is a block comment,
+Here is how to create a class:
+
+Houseof name{
+    PS: variables and functions here
+    mix(parameters){} PS: Constructor
+    pour(){} PS: Destructor
+}
+
+In this program, we create the Houseof Balenciaga
+
+Expected output for Balenciaga test:
+"House of Balenciaga"
+"Members: Elektra, Angel, Mother Luxe"
+"Fame Level: 99"
+"Net Worth: $1200000.5"
+"Wins: 12"
+"House of Balenciaga exits the runway."
+
+:]
+
+Houseof FashionHouse {
+    string name;
+    Array members[3 : string];
+    int fameLevel;
+    double netWorth;
+    int wins;
+
+    mix(string houseName, string m1, string m2, string m3, int fame, double worth, int trophies){
+        name = houseName;
+        members[0] = m1;
+        members[1] = m2;
+        members[2] = m3;
+        fameLevel = fame;
+        netWorth = worth;
+        wins = trophies;
+    }
+
+    Serve info(ReturnType void){
+        gossip("House of " + give(name));
+        gossip("Members: " + give(members[0]) + ", " + give(members[1]) + ", " + give(members[2]));
+        gossip("Fame Level: " + give(fameLevel));
+        gossip("Net Worth: $" + give(netWorth));
+        gossip("Wins: " + give(wins));
+    }
+
+    pour(){
+        gossip("House of " + give(name) + " exits the runway.");
+    }
+}
+
+Ballroom(){
+    FashionHouse balenciaga = new FashionHouse(
+            "Balenciaga",
+            "Elektra", "Angel", "Mother Luxe",
+            99, 1200000.50, 12
+        );
+    balenciaga.info();
+}

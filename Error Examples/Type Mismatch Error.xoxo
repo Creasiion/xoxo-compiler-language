@@ -1,0 +1,4 @@
+PS: Adding string to int causes a type mismatch, use --stage semantic
+
+string name = "Spinney's here";
+int value = name;

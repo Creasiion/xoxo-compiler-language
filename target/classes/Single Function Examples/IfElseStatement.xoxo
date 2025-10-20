@@ -1,0 +1,8 @@
+ballroom() {
+    boolean isSlay = false;
+    if (isSlay == true) then {
+        gossip("Yes queen!");
+    }or else{
+        gossip("Oopsies!");
+    }
+}

@@ -1,0 +1,4 @@
+PS: Using variable "total" before it’s declared, use --stage semantic
+
+gossip(total);
+int total = 5;

@@ -1,0 +1,14 @@
+PS: This is a comment!
+PS[: This is a block comment,
+This is proof of manipulating and creating static arrays :]
+
+ballroom(){
+    Array fameScores[3 : int] = [1,2,3];
+    gossip(fameScores[0]);
+    gossip(fameScores[1]);
+    gossip(fameScores[2]);
+    fameScores[1] = 4;
+    gossip(fameScores[0]);
+    gossip(fameScores[1]);
+    gossip(fameScores[2]);
+}

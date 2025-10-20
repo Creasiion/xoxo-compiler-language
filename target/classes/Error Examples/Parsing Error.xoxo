@@ -1,0 +1,4 @@
+PS: Missing semicolon will cause a parsing error, use --stage parse, expecting missing ";" error
+
+int score = 100  PS: missing semicolon here
+gossip(score);
